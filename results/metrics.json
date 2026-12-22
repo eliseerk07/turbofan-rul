@@ -1,0 +1,106 @@
+{
+  "subset": "FD001",
+  "rul_cap": 125,
+  "kept_sensors": [
+    "s2",
+    "s3",
+    "s4",
+    "s7",
+    "s8",
+    "s9",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s17",
+    "s20",
+    "s21"
+  ],
+  "dropped_sensors": [
+    "s1",
+    "s5",
+    "s6",
+    "s10",
+    "s16",
+    "s18",
+    "s19"
+  ],
+  "n_features": 85,
+  "cv": {
+    "Baseline (mean RUL)": {
+      "cv_rmse_mean": 41.67,
+      "cv_rmse_std": 0.0,
+      "fold_rmse": [
+        41.68,
+        41.67,
+        41.67,
+        41.67,
+        41.67
+      ],
+      "seconds": 0.1
+    },
+    "Ridge regression": {
+      "cv_rmse_mean": 19.53,
+      "cv_rmse_std": 1.17,
+      "fold_rmse": [
+        21.02,
+        19.72,
+        19.74,
+        17.41,
+        19.74
+      ],
+      "seconds": 0.2
+    },
+    "Random forest": {
+      "cv_rmse_mean": 16.16,
+      "cv_rmse_std": 0.59,
+      "fold_rmse": [
+        16.79,
+        16.02,
+        16.25,
+        15.12,
+        16.62
+      ],
+      "seconds": 94.8
+    },
+    "Gradient boosting": {
+      "cv_rmse_mean": 16.17,
+      "cv_rmse_std": 0.6,
+      "fold_rmse": [
+        16.22,
+        16.06,
+        16.3,
+        15.21,
+        17.09
+      ],
+      "seconds": 14.1
+    }
+  },
+  "best_model": "Random forest",
+  "test": {
+    "model": "Random forest",
+    "n_engines": 100,
+    "rmse": 18.27,
+    "rmse_capped_truth": 17.09,
+    "nasa_score": 590.6,
+    "mean_error": -0.36
+  },
+  "top_features": {
+    "cycle": 12.0,
+    "s4_mean10": 3.96,
+    "s9_mean5": 2.86,
+    "s11_mean5": 2.66,
+    "s9_mean10": 2.55,
+    "s15_mean10": 2.46,
+    "s11_mean10": 2.07,
+    "s4_mean5": 2.04,
+    "s14_mean10": 1.92,
+    "s15_mean5": 1.5,
+    "s14_mean5": 1.31,
+    "s2_mean10": 1.28,
+    "s21_mean10": 1.19,
+    "s3_mean10": 1.15,
+    "s7_std10": 0.93
+  }
+}
